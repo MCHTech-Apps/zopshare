@@ -18,8 +18,7 @@
 > **"Windows protected your PC" message?**
 > This is normal for new apps that aren't widely known yet. Click **More info**, then **Run anyway**.
 
-**For your phone:** install **Zopshare: Share to Any Device** from the Google Play Store.
-<!-- TODO: add the Play Store link here once the app is published -->
+**For your phone:** install [**Zopshare: Share to Any Device**](https://play.google.com/store/apps/details?id=com.mahe.zopshare) from the Google Play Store.
 
 ---
 
@@ -34,8 +33,7 @@ No Wi-Fi router? Turn on your phone's hotspot and connect the PC to it. Files ar
 
 ## First-time setup
 
-1. **Allow Zopshare through the firewall.** The first time you receive files, Windows asks whether to allow Zopshare on your network. Tick **Private networks** and click **Allow**.
-2. **Set your Wi-Fi to Private.** Open **Settings → Network & internet → Wi-Fi**, click your network, and choose **Private network**. On a Public network, Windows hides your PC from other devices. Zopshare shows a warning if this is the problem.
+1. **Allow Zopshare through the firewall.** The first time you receive files, Windows asks whether to allow Zopshare on your network. Tick **both** boxes (**Private** and **Public networks**) and click **Allow**. If you cancelled that prompt, Windows blocks Zopshare and the app shows a warning explaining how to fix it.
 
 ---
 
@@ -50,7 +48,7 @@ No Wi-Fi router? Turn on your phone's hotspot and connect the PC to it. Files ar
 1. Click **Start receiving**.
 2. On the phone, open Zopshare and pick your PC's name.
 
-Received files are saved in your **Downloads** folder. Click **Open** or **Show in folder** to find them. You can change the save folder in **Settings**.
+Received files are saved in **Downloads\Zopshare**. Click **Open** or **Show in folder** to find them. You can change the save folder in **Settings**.
 
 ---
 
@@ -61,7 +59,7 @@ No. Files travel directly between your devices over your local Wi-Fi or hotspot.
 
 **My PC doesn't show up on the phone. What should I do?**
 - Make sure both devices are on the same Wi-Fi network.
-- Check that your Wi-Fi is set to **Private** (see First-time setup).
+- Check that Zopshare is allowed through the firewall (see First-time setup). If the phone sees your PC but says it failed to connect, the firewall is usually blocking it.
 - Make sure you clicked **Start receiving** on the PC.
 - Still not working? Zopshare shows your PC's IP address. On the phone, tap **Having trouble?** and type that address.
 
